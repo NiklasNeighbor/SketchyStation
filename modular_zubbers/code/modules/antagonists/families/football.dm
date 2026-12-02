@@ -10,7 +10,7 @@
 /obj/item/clothing/mask/whistle/referee
 	name = "referee whistle"
 	desc = "An official THE BIG GAME referee whistle. Perfect for issuing penalties."
-	icon = 'modular_zubbers/icons/misc/families_icons/obj/gang/football.dmi'
+	//icon = 'modular_zubbers/icons/misc/families_icons/obj/gang/football.dmi' //for some reason the worn icon breaks. No matter, the generic icon is good too
 	icon_state = "referee_whistle"
 	worn_icon_state = "referee_whistle"
 
